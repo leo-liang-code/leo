@@ -1,0 +1,7 @@
+interface:
+  display_name: "《社会学研究》审阅"
+  short_description: "按《社会学研究》规范审阅中文论文草稿"
+  default_prompt: "Use $sociology-research-review to review this Chinese sociology paper for 《社会学研究》 formatting, citations, argument flow, and Word-ready revision notes."
+
+policy:
+  allow_implicit_invocation: true
